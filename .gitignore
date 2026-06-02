@@ -1,0 +1,25 @@
+# Entorno virtual
+venv/
+
+# Variables de entorno — NUNCA subir al repo
+.env
+
+# Base de datos local
+db.sqlite3
+
+# Archivos estáticos compilados
+staticfiles/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDEs
+.vscode/
+.idea/
+
+# Zappa — archivos temporales de despliegue
+.zappa/

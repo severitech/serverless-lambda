@@ -1,0 +1,30 @@
+{
+    "produccion": {
+        "app_function": "lambda_handler.handler",
+        "aws_region": "us-east-2",
+        "project_name": "erp-serverless",
+        "runtime": "python3.11",
+        "s3_bucket": "erp-serverless-despliegue",
+        "django_settings": "serverLess.settings",
+        "manage_roles": true,
+        "slim_handler": true,
+        "timeout_seconds": 30,
+        "memory_size": 512,
+        "environment_variables": {
+            "DJANGO_SETTINGS_MODULE": "serverLess.settings",
+            "SECRET_KEY": "no01zOeF_KBLc0KTQRH3RK7eN7-6Z9yNdtkH5K4bWpje9KrJZU3xiQdyasDSTPWXV4E",
+            "DEBUG": "False",
+            "ALLOWED_HOSTS": ".execute-api.us-east-2.amazonaws.com"
+        },
+        "exclude": [
+            "venv",
+            ".git",
+            "__pycache__",
+            "*.pyc",
+            "db.sqlite3",
+            ".env",
+            "staticfiles",
+            "scripts"
+        ]
+    }
+}

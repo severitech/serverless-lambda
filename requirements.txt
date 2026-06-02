@@ -1,0 +1,22 @@
+# Dependencias del backend ERP — usadas tanto en local como en Lambda
+
+# Framework web
+Django==6.0.3
+
+# Handler WSGI para AWS Lambda (traduce eventos API Gateway → Django)
+mangum==0.21.0
+
+# Variables de entorno desde archivo .env
+django-environ==0.13.0
+
+# CORS — permite peticiones desde la app móvil
+django-cors-headers==4.9.0
+
+# Archivos estáticos sin S3 (WhiteNoise sirve el admin de Django en Lambda)
+whitenoise==6.12.0
+
+# PostgreSQL para producción en RDS
+psycopg2-binary==2.9.12
+
+# Utilidades HTTP
+requests==2.34.2
